@@ -164,9 +164,6 @@ TEKKEN-MOTION/
 - [ ] Support gamepad emulation (virtual controller) as an alternative to keyboard simulation
 - [ ] Add a config validation step so a corrupted JSON config fails gracefully with a clear message
 
-## Credits & Contributions
-
-This project was originally developed as a team project. **Hamza Sajjad** implemented the core computer-vision and control modules — the pose-tracking system (`pose/`), the motion-tracking system (`track/`), and the shared input/settings layer (`core/`).
 
 ## License
 
