@@ -4,7 +4,7 @@
   <img src="https://img.shields.io/badge/Python-3.12-blue.svg" alt="Python 3.12">
   <img src="https://img.shields.io/badge/OpenCV-4.11-green.svg" alt="OpenCV 4.11">
   <img src="https://img.shields.io/badge/MediaPipe-0.10-orange.svg" alt="MediaPipe 0.10">
-  <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="MIT License">
+ 
 </p>
 
 Play Tekken through body gestures — a hands-free, controller-free gaming experience powered entirely by computer vision.
